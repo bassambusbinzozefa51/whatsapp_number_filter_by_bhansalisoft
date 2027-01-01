@@ -219,17 +219,8 @@ privacy requirements, and honour consent and opt-out requests.
 
 ## Product
 
-[BhansaliSoft – WhatsApp Number Filter](https://bhansalisoft.com/product/What-number-filter)
+[WhatsApp Number Filter & Number Generator](https://bhansalisoft.com/product/What-number-filter?ref=git_bass)
 
-## Support
 
-For product licensing and support, refer to the product page and the seller's
-official support channels. The product description lists:
-
-`bhansalisoft781986@gmail.com`
-
-## License
-
-This repository contains a dummy project scaffold. The commercial desktop
 software and its distribution rights remain subject to the license supplied
 by BhansaliSoft.
