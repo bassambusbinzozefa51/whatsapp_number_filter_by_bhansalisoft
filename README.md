@@ -8,7 +8,7 @@
 ![Project](https://img.shields.io/badge/Project-Dummy%20Starter-orange)
 ![Output](https://img.shields.io/badge/Output-JSON-brightgreen)
 
-[Product Page](https://bhansalisoft.com/product/What-number-filter)
+[WhatsApp Number Filter & Number Generator](https://bhansalisoft.com/product/What-number-filter?ref=git_bass)
 
 </div>
 
